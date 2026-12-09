@@ -1,0 +1,11 @@
+org_rows passed=true severity=info
+contacts passed=true severity=info
+tier_dist passed=true severity=info
+status_dist passed=true severity=info
+credit_cov passed=true severity=info
+primary_missing passed=true severity=info
+expected_count passed=false severity=warning
+---- totals ----
+N_SRC=40 N_IN=34 N_ERR=2 N_DUP=4 -> 40==34+2+4
+C_SPLIT=62 C_IN=55 C_DUP=4 C_ERR=3 -> 62==55+4+3
+COV=28/34=0.82

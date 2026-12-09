@@ -1,0 +1,9 @@
+{
+  "batch_no": "BATCH-TIER-ONLY",
+  "imported_at": "2026-11-30T01:36:00+08:00",
+  "expected_member_count": null,
+  "expected_names": [],
+  "tier_override": {
+    "虚构会员企业001": "SILVER"
+  }
+}
